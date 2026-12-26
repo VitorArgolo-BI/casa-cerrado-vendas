@@ -68,7 +68,7 @@ Os valores são simulações simples e não devem ser somados: preço maior ou d
 3. **Curva ABC (Excel):** classificação por fórmulas, com limites editáveis.
 4. **Modelo e painel (Power BI):** esquema estrela com 1 tabela fato e 4 dimensões, 32 medidas DAX (24 de análise e 8 de apoio visual) e 4 páginas.
 
-As decisões de tratamento estão comentadas em [`scripts/montar_sqlite.py`](scripts/montar_sqlite.py) e nas etapas do Power Query. Usei IA como apoio na construção do código e do painel.
+As decisões de tratamento estão comentadas em [`scripts/montar_sqlite.py`](scripts/montar_sqlite.py) e nas etapas do Power Query.
 
 ## Estrutura
 
