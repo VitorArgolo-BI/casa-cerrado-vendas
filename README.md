@@ -45,11 +45,11 @@ São 4 páginas com a mesma identidade: verde para resultado, cor de barro para 
 
 | Curva ABC | Lojas e vendedores |
 | --- | --- |
-| ![Prévia da página Curva ABC](imagens/painel-2-curva-abc.png) | ![Prévia da página Lojas e vendedores](imagens/painel-3-lojas-e-vendedores.png) |
+| ![Captura da página Curva ABC](imagens/painel-2-curva-abc.png) | ![Captura da página Lojas e vendedores](imagens/painel-3-lojas-e-vendedores.png) |
 
-![Prévia da página Campanha e mix](imagens/painel-4-campanha-e-mix.png)
+![Captura da página Campanha e mix](imagens/painel-4-campanha-e-mix.png)
 
-A Visão executiva é uma captura do Power BI Desktop. As outras três páginas são prévias do layout, montadas com os números deste projeto, e podem variar um pouco em fontes e espaçamentos.
+As imagens são capturas do painel aberto no Power BI Desktop.
 
 ## Recomendações
 
@@ -82,7 +82,7 @@ excel/           curva ABC com fórmulas
 powerbi/         projeto do Power BI (.pbip), com modelo e relatório em texto
 scripts/         geração da base, limpeza, planilha, gráficos, identidade visual e conferência
 docs/            números de conferência entre SQL e Power BI
-imagens/         gráficos, captura e prévias do painel usados neste README
+imagens/         gráficos e capturas do painel usados neste README
 ```
 
 ## Como abrir o painel
