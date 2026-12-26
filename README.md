@@ -70,6 +70,8 @@ Os valores são simulações simples e não devem ser somados: preço maior ou d
 
 As decisões de tratamento estão comentadas em [`scripts/montar_sqlite.py`](scripts/montar_sqlite.py) e nas etapas do Power Query.
 
+Uso IA como apoio para trazer eficiência, conferência e automatização para as minhas atividades na construção do código e do painel.
+
 ## Estrutura
 
 ```text
