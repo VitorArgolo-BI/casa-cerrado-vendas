@@ -80,7 +80,7 @@ dados/           banco SQLite já tratado
 sql/             8 consultas, uma por pergunta de negócio
 excel/           curva ABC com fórmulas
 powerbi/         projeto do Power BI (.pbip), com modelo e relatório em texto
-scripts/         geração da base, limpeza, planilha, gráficos e conferência
+scripts/         geração da base, limpeza, planilha, gráficos, identidade visual e conferência
 docs/            números de conferência entre SQL e Power BI
 imagens/         gráficos, captura e prévias do painel usados neste README
 ```
